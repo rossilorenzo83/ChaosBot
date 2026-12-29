@@ -253,7 +253,7 @@
         <dependency>
             <groupId>net.sourceforge.tess4j</groupId>
             <artifactId>tess4j</artifactId>
-            <version>5.22.0</version>
+            <version>5.23.0</version>
         </dependency>
 
         <dependency>
